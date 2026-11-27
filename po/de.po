@@ -1,0 +1,1019 @@
+# German translation for windows-pdf-editor.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the windows-pdf-editor package.
+# Translators:
+# Konstantinos Poulios, 2008-2017
+# David Auer, 2023
+# Milo Ivir <mail@milotype.de>, 2020, 2021
+# Dr. Tobias Quathamer <toddy@debian.org>, 2021
+# David Kyburz, 2022, 2023
+# Steffen Rehberg 2024
+# Malgardian 2025
+# Sebastian Scherch, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: windows-pdf-editor\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-18 16:00+0100\n"
+"PO-Revision-Date: 2025-07-09 08:35+0200\n"
+"Last-Translator: Sebastian Scherch\n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 48.0\n"
+
+#: windows-pdf-editor/splitter.py:87
+msgid "#Col"
+msgstr "Spalte"
+
+#: windows-pdf-editor/splitter.py:87
+msgid "#Row"
+msgstr "Zeile"
+
+#: windows-pdf-editor/pageutils.py:128 windows-pdf-editor/pageutils.py:553
+#: windows-pdf-editor/pageutils.py:555
+msgid "%"
+msgstr "%"
+
+#: windows-pdf-editor/pageutils.py:276
+msgid "% of height"
+msgstr "% der Höhe"
+
+#: windows-pdf-editor/pageutils.py:276
+msgid "% of width"
+msgstr "% der Breite"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3195
+#, python-format
+msgid "%s is a tool for rearranging and modifying PDF files."
+msgstr "%s ist ein Werkzeug zum Neuordnen und Ändern von PDF-Dateien."
+
+#: windows-pdf-editor/config.py:334
+msgid "(Libhandy missing)"
+msgstr "(Libhandy fehlt)"
+
+#: windows-pdf-editor/config.py:326
+msgid "(Requires restart)"
+msgstr "(Erfordert Neustart)"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1413
+#, python-format
+msgid "A file named \"%s\" already exists. Do you want to replace it?"
+msgstr ""
+"Eine Datei mit dem Namen »%s« existiert bereits. Möchten Sie diese ersetzen?"
+
+#: windows-pdf-editor/search.py:42
+msgid "All"
+msgstr "Alles"
+
+#: data/menu.ui:254 data/menu.ui:444
+msgid "All From _Same File"
+msgstr "Alle der _gleichen Datei"
+
+#: windows-pdf-editor/windows-pdf-editor.py:728
+msgid "All files"
+msgstr "Alle Dateien"
+
+#: windows-pdf-editor/windows-pdf-editor.py:517 windows-pdf-editor/windows-pdf-editor.py:596
+msgid "All pages must have the same size."
+msgstr "Alle Seiten müssen die gleiche Größe haben."
+
+#: windows-pdf-editor/windows-pdf-editor.py:699
+msgid "All supported files"
+msgstr "Alle unterstützten Dateien"
+
+#: windows-pdf-editor/exporter.py:522
+msgid "Auto Rotate"
+msgstr "Automatisch drehen"
+
+#: windows-pdf-editor/pageutils.py:254
+msgid "Bottom"
+msgstr "Unten"
+
+#: windows-pdf-editor/pageutils.py:486
+msgid "Bottom to Top"
+msgstr "Unten nach oben"
+
+#: windows-pdf-editor/core.py:599
+msgid "Clipboard image"
+msgstr "Zwischenablage-Bild"
+
+#: windows-pdf-editor/pageutils.py:469 windows-pdf-editor/splitter.py:60
+msgid "Columns"
+msgstr "Spalten"
+
+#: data/menu.ui:161 data/menu.ui:407
+msgid "Copy _Image"
+msgstr "_Bild kopieren"
+
+#: data/menu.ui:166 data/menu.ui:412
+msgid "Copy _Text"
+msgstr "_Text kopieren"
+
+#: windows-pdf-editor/metadata.py:49
+msgid "Created"
+msgstr "Erstellt"
+
+#: windows-pdf-editor/metadata.py:47
+msgid "Creator"
+msgstr "Ersteller"
+
+#: windows-pdf-editor/metadata.py:48
+msgid "Creator tool"
+msgstr "Erstellungswerkzeug"
+
+#: windows-pdf-editor/pageutils.py:351
+msgid "Crop & Add margins"
+msgstr "Seitenränder beschneiden & hinzufügen"
+
+#: windows-pdf-editor/pageutils.py:1002
+msgid "Crop Margins"
+msgstr "Seitenränder beschneiden"
+
+#: data/menu.ui:194 data/menu.ui:490
+msgid "Crop White Borders"
+msgstr "Weiße Ränder beschneiden"
+
+#: windows-pdf-editor/pageutils.py:266 windows-pdf-editor/windows-pdf-editor.py:3169
+msgid ""
+"Cropping/hiding does not remove any content from the PDF file, it only hides "
+"it."
+msgstr ""
+"Durch Beschneiden/Verbergen wird kein Inhalt aus der PDF-Datei entfernt, er "
+"wird nur verborgen."
+
+#: data/menu.ui:114 data/menu.ui:355
+msgid "Cu_t"
+msgstr "_Ausschneiden"
+
+#: windows-pdf-editor/pageutils.py:154
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1538
+msgid "Despite the warnings the document(s) should have no visible issues."
+msgstr ""
+"Trotz der Warnungen sollte(n) das/die Dokument(e) keine sichtbaren Probleme "
+"aufweisen."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1247
+msgid "Discard changes and close?"
+msgstr "Änderungen verwerfen und schließen?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1284
+msgid "Discard changes and quit?"
+msgstr "Änderungen verwerfen und beenden?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3176
+msgid "Do not show this dialog again."
+msgstr "Diesen Dialog nicht mehr anzeigen."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1238
+msgid "Do_n’t Save"
+msgstr "_Nicht speichern"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1545
+msgid "Don't show warnings when saving again."
+msgstr "Beim erneuten Speichern keine Warnungen anzeigen."
+
+#: data/menu.ui:198 data/menu.ui:494
+msgid "Dupl_icate"
+msgstr "_Duplizieren"
+
+#: data/menu.ui:52 data/menu.ui:527
+msgid "E_xport"
+msgstr "E_xportieren"
+
+#: data/menu.ui:55 data/menu.ui:530
+msgid "E_xport Selection to a Single File…"
+msgstr "Auswahl in eine Datei e_xportieren…"
+
+#: data/menu.ui:319
+msgid "Edit _Properties"
+msgstr "Eige_nschaften ändern"
+
+#: windows-pdf-editor/metadata.py:213
+msgid "Edit properties"
+msgstr "Eigenschaften ändern"
+
+#: windows-pdf-editor/splitter.py:62
+msgid "Equal column width"
+msgstr "Gleiche Spaltenbreite"
+
+#: windows-pdf-editor/splitter.py:62
+msgid "Equal row height"
+msgstr "Gleiche Zeilenhöhe"
+
+#: windows-pdf-editor/windows-pdf-editor.py:2122
+msgid "Exploding into images…"
+msgstr "In Einzelbilder umwandeln…"
+
+#: data/menu.ui:60 data/menu.ui:535
+msgid "Export Selection to _Individual Files…"
+msgstr "Auswahl in E_inzeldateien exportieren…"
+
+#: data/menu.ui:74 data/menu.ui:549
+msgid "Export Selection to _JPG Images…"
+msgstr "Auswahl als _JPG Bilddateien exportieren…"
+
+#: data/menu.ui:69 data/menu.ui:544
+msgid "Export Selection to _PNG Images…"
+msgstr "Auswahl als _PNG Bilddateien exportieren…"
+
+#: data/menu.ui:84 data/menu.ui:559
+msgid "Export Selection to _Rasterized PDF (jpg)…"
+msgstr "Auswahl als ge_rastertes PDF (JPG) exportieren…"
+
+#: data/menu.ui:79 data/menu.ui:554
+msgid "Export Selection to _Rasterized PDF (png)…"
+msgstr "Auswahl als ge_rastertes PDF (PNG) exportieren…"
+
+#: data/menu.ui:65 data/menu.ui:540
+msgid "Export _All Pages to Individual Files…"
+msgstr "_Alle Seiten in Einzeldateien exportieren…"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1354
+msgid "Export…"
+msgstr "Exportieren…"
+
+#: windows-pdf-editor/core.py:601 windows-pdf-editor/windows-pdf-editor.py:1813
+msgid "File is neither pdf nor image"
+msgstr "Datei ist weder ein PDF noch ein Bild"
+
+#: windows-pdf-editor/windows-pdf-editor.py:341
+msgid "File(s) to open"
+msgstr "Zu öffnende Datei(en)"
+
+#: windows-pdf-editor/search.py:43
+msgid "Find All"
+msgstr "Alle suchen"
+
+#: windows-pdf-editor/search.py:38
+msgid "Find Next"
+msgstr "Nächsten suchen"
+
+#: windows-pdf-editor/search.py:33
+msgid "Find Previous"
+msgstr "Vorherigen suchen"
+
+#: data/menu.ui:312
+msgid "Find _All"
+msgstr "_Alle suchen"
+
+#: data/menu.ui:308
+msgid "Find _Next"
+msgstr "_Nächsten suchen"
+
+#: data/menu.ui:304
+msgid "Find _Previous"
+msgstr "_Vorherigen suchen"
+
+#: windows-pdf-editor/pageutils.py:347
+msgid "Fit mode"
+msgstr "Anpassungsmodus"
+
+#: windows-pdf-editor/exporter.py:520
+msgid "Fit to Full Page"
+msgstr "An ganze Seite anpassen"
+
+#: windows-pdf-editor/exporter.py:519
+msgid "Fit to Printable Area"
+msgstr "An Druckbereich anpassen"
+
+#: windows-pdf-editor/pageutils.py:356
+msgid "Fit to paper"
+msgstr "An Papierformat anpassen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3173
+msgid "For more info see"
+msgstr "Weitere Informationen finden Sie im"
+
+#: windows-pdf-editor/config.py:370
+msgid "For more options see:"
+msgstr "Weitere Optionen in der Konfigurationsdatei:"
+
+#: data/menu.ui:291
+msgid "Full_screen"
+msgstr "Voll_bild"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3217
+msgid "GNU General Public License (GPL) Version 3."
+msgstr "GNU General Public License (GPL) Version 3."
+
+#: windows-pdf-editor/config.py:365
+msgid "Greyscale"
+msgstr "Graustufen"
+
+#: windows-pdf-editor/pageutils.py:145
+msgid "Height"
+msgstr "Höhe"
+
+#: windows-pdf-editor/splitter.py:88
+msgid "Height in %"
+msgstr "Höhe in %"
+
+#: windows-pdf-editor/pageutils.py:1002
+msgid "Hide Margins"
+msgstr "Ränder verbergen"
+
+#: windows-pdf-editor/pageutils.py:481
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: windows-pdf-editor/splitter.py:61
+msgid "Horizontal Splits"
+msgstr "Waagerechte Teilungen"
+
+#: windows-pdf-editor/pageutils.py:552
+msgid "Horizontal offset"
+msgstr "Horizontale Verschiebung"
+
+#: windows-pdf-editor/config.py:354
+msgid "Image Export"
+msgstr "Bildexport"
+
+#: windows-pdf-editor/core.py:589
+msgid "Image files are only supported with img2pdf"
+msgstr "Bilddateien werden nur mit img2pdf unterstützt"
+
+#: windows-pdf-editor/core.py:596
+msgid "Image format is not supported by img2pdf"
+msgstr "Bildformat wird von img2pdf nicht unterstützt"
+
+#: windows-pdf-editor/windows-pdf-editor.py:2119
+msgid "Img2pdf missing."
+msgstr "Img2pdf nicht vorhanden"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1617
+msgid "Img2pdf support missing."
+msgstr "Img2pdf Unterstützung nicht vorhanden."
+
+#: data/windows-pdf-editor.ui:58
+msgid "Import"
+msgstr "Importieren"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1627
+msgid "Import…"
+msgstr "Importieren …"
+
+#: data/menu.ui:214 data/menu.ui:510
+msgid "Insert Blan_k Page…"
+msgstr "_Leere Seite einfügen …"
+
+#: windows-pdf-editor/pageutils.py:435
+msgid "Insert Blank Page"
+msgstr "Leere Seite einfügen"
+
+#: windows-pdf-editor/metadata.py:184
+msgid "Invalid date format. Input discarded."
+msgstr "Ungültiges Datumsformat. Eingabe verworfen."
+
+#: windows-pdf-editor/windows-pdf-editor.py:719
+msgid "JPEG images"
+msgstr "JPEG-Dateien"
+
+#: windows-pdf-editor/metadata.py:45
+msgid "Keywords"
+msgstr "Schlagworte"
+
+#: windows-pdf-editor/pageutils.py:164
+msgid "Landscape"
+msgstr "Querformat"
+
+#: windows-pdf-editor/config.py:324
+msgid "Language"
+msgstr "Sprache"
+
+#: windows-pdf-editor/pageutils.py:254
+msgid "Left"
+msgstr "Links"
+
+#: windows-pdf-editor/pageutils.py:483
+msgid "Left to Right"
+msgstr "Links nach rechts"
+
+#: data/windows-pdf-editor.ui:122
+msgid "Main Menu"
+msgstr "Hauptmenü"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3212
+msgid "Maintainers and contributors"
+msgstr "Hauptentwickler und Mitwirkende"
+
+#: windows-pdf-editor/pageutils.py:467
+msgid "Margin"
+msgstr "Seitenrand"
+
+#: windows-pdf-editor/pageutils.py:453
+msgid "Merge Pages"
+msgstr "Seiten zusammenfügen"
+
+#: windows-pdf-editor/pageutils.py:518
+msgid "Merged page size:"
+msgstr "Größe der zusammengefügten Seiten:"
+
+#: windows-pdf-editor/metadata.py:50
+msgid "Modified"
+msgstr "Geändert"
+
+#: windows-pdf-editor/pageutils.py:498
+msgid "Non-uniform page size - using max size"
+msgstr "Uneinheitliche Seitengröße - die größte Seite ist maßgeblich"
+
+#: windows-pdf-editor/exporter.py:518
+msgid "None"
+msgstr "Keine"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3162
+msgid "Note"
+msgstr "Hinweis"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3168
+msgid "Note the limitations:"
+msgstr "Beachten Sie die Einschränkungen:"
+
+#: data/windows-pdf-editor.ui:37
+msgid "Open"
+msgstr "Öffnen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1469
+msgid "Open…"
+msgstr "Öffnen…"
+
+#: windows-pdf-editor/config.py:362
+msgid "Optimize"
+msgstr "Optimieren"
+
+#: windows-pdf-editor/pageutils.py:162
+msgid "Orientation"
+msgstr "Ausrichtung"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3170
+msgid "Outlines and links can be preserved only in certain cases."
+msgstr ""
+"Inhaltsverzeichnisse und Verweise könnnen nur in bestimmten Fällen erhalten "
+"werden."
+
+#: windows-pdf-editor/pageutils.py:1055
+msgid "Overlay"
+msgstr "Overlay"
+
+#: windows-pdf-editor/windows-pdf-editor.py:322
+msgid ""
+"PDF Arranger is a small python-gtk application, which helps the user to "
+"merge or split pdf documents and rotate, crop and rearrange their pages "
+"using an interactive and intuitive graphical interface. It is a frontend for "
+"pikepdf."
+msgstr ""
+"PDF Arranger ist eine kleine Python-GTK-Anwendung, die dem Benutzer hilft, "
+"PDF-Dokumente zusammenzuführen oder aufzuteilen und ihre Seiten mit Hilfe "
+"einer interaktiven und intuitiven grafischen Oberfläche zu drehen, "
+"zuzuschneiden und neu anzuordnen. Es ist ein Frontend für Pikepdf."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1807
+msgid "PDF document is damaged"
+msgstr "PDF-Dokument ist beschädigt"
+
+#: windows-pdf-editor/windows-pdf-editor.py:703
+msgid "PDF files"
+msgstr "PDF-Dateien"
+
+#: windows-pdf-editor/windows-pdf-editor.py:711
+msgid "PNG images"
+msgstr "PNG-Dateien"
+
+#: windows-pdf-editor/exporter.py:573
+msgid "Page Handling"
+msgstr "Seitenhandhabung"
+
+#: windows-pdf-editor/pageutils.py:494
+msgid "Page Order"
+msgstr "Sortierung"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3240
+msgid "Page Size:"
+msgstr "Seitengröße:"
+
+#: windows-pdf-editor/pageutils.py:343
+msgid "Page size"
+msgstr "Seitengröße"
+
+#: windows-pdf-editor/pageutils.py:151
+msgid "Paper size"
+msgstr "Papierformat"
+
+#: windows-pdf-editor/core.py:474
+msgid "Password"
+msgstr "Passwort"
+
+#: windows-pdf-editor/core.py:452
+msgid "Password required"
+msgstr "Passwort wird benötigt"
+
+#: data/menu.ui:127 data/menu.ui:368
+msgid "Past_e Special"
+msgstr "Spezielles Ein_fügen"
+
+#: data/menu.ui:144 data/menu.ui:386
+msgid "Paste As O_verlay…"
+msgstr "Als _Overlay einfügen …"
+
+#: data/menu.ui:139 data/menu.ui:381
+msgid "Paste As _Even Pages"
+msgstr "Als _gerade Seiten einfügen"
+
+#: data/menu.ui:134 data/menu.ui:376
+msgid "Paste As _Odd Pages"
+msgstr "Als _ungerade Seiten einfügen"
+
+#: data/menu.ui:149 data/menu.ui:391
+msgid "Paste As _Underlay…"
+msgstr "Als _Hintergrund einfügen …"
+
+#: data/menu.ui:122 data/menu.ui:363
+msgid "Paste _After"
+msgstr "Einfügen _nach"
+
+#: data/menu.ui:129 data/menu.ui:371
+msgid "Paste _Before"
+msgstr "Einfügen _vor"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1967
+msgid "Pasted data not valid. Aborting paste."
+msgstr "Eingefügte Daten sind ungültig. Einfügen wird abgebrochen."
+
+#: windows-pdf-editor/config.py:356
+msgid "Pixels/inch:"
+msgstr "Pixel/Inch:"
+
+#: windows-pdf-editor/pageutils.py:163
+msgid "Portrait"
+msgstr "Hochformat"
+
+#: data/menu.ui:325
+msgid "Pre_ferences"
+msgstr "_Einstellungen"
+
+#: windows-pdf-editor/config.py:314
+msgid "Preferences"
+msgstr "Einstellungen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:333
+msgid "Print the version of PDF Arranger and exit"
+msgstr "PDF Arranger Version anzeigen und beenden"
+
+#: windows-pdf-editor/config.py:339
+msgid "Printing"
+msgstr "Drucken"
+
+#: windows-pdf-editor/exporter.py:554
+msgid "Printing…"
+msgstr "Drucken…"
+
+#: windows-pdf-editor/metadata.py:46
+msgid "Producer"
+msgstr "Hersteller"
+
+#: windows-pdf-editor/metadata.py:227
+msgid "Property"
+msgstr "Eigenschaft"
+
+#: windows-pdf-editor/pageutils.py:1122
+msgid "Range Select"
+msgstr "Bereichsauswahl"
+
+#: data/menu.ui:202 data/menu.ui:498
+msgid "Re_verse Order"
+msgstr "Rei_henfolge umkehren"
+
+#: windows-pdf-editor/pageutils.py:357
+msgid "Relative"
+msgstr "Relativ"
+
+#: windows-pdf-editor/exporter.py:591
+msgid "Rendering Preview…"
+msgstr "Vorschau erstellen…"
+
+#: windows-pdf-editor/windows-pdf-editor.py:991
+msgid "Rendering…"
+msgstr "Vorschau erstellen…"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1415
+msgid "Replace"
+msgstr "Ersetzen"
+
+#: windows-pdf-editor/config.py:346
+msgid "Retain document-level information of the first opened file"
+msgstr "Dokumentinformationen der zuerst geöffneten Datei beibehalten"
+
+#: windows-pdf-editor/pageutils.py:254
+msgid "Right"
+msgstr "Rechts"
+
+#: windows-pdf-editor/pageutils.py:484
+msgid "Right to Left"
+msgstr "Rechts nach links"
+
+#: data/windows-pdf-editor.ui:203
+msgid "Rotate Left"
+msgstr "Nach links drehen"
+
+#: data/windows-pdf-editor.ui:227
+msgid "Rotate Right"
+msgstr "Nach rechts drehen"
+
+#: data/menu.ui:172 data/menu.ui:468
+msgid "Rotate _Left"
+msgstr "Nach _links drehen"
+
+#: windows-pdf-editor/pageutils.py:470 windows-pdf-editor/splitter.py:60
+msgid "Rows"
+msgstr "Zeilen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3207
+#, python-format
+msgid "Running on %s"
+msgstr "Betriebssystem: %s"
+
+#: data/menu.ui:259 data/menu.ui:449
+msgid "Same Page _Format"
+msgstr "Gleiches Seiten_format"
+
+#: data/windows-pdf-editor.ui:78
+msgid "Save"
+msgstr "Speichern"
+
+#: data/windows-pdf-editor.ui:97
+msgid "Save As"
+msgstr "Speichern unter"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1354
+msgid "Save As…"
+msgstr "Speichern unter …"
+
+#: data/menu.ui:47
+msgid "Save _As…"
+msgstr "Speichern _unter …"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1256
+msgid "Save changes before closing?"
+msgstr "Änderungen vor dem Schließen speichern?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1293
+msgid "Save changes before quitting?"
+msgstr "Änderungen vor dem Beenden speichern?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1253
+#, python-brace-format
+msgid "Save changes to “{}” before closing?"
+msgstr "Änderungen an »{}« vor dem Schließen speichern?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1290
+#, python-brace-format
+msgid "Save changes to “{}” before quitting?"
+msgstr "Änderungen an »{}« vor dem Beenden speichern?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1563
+msgid "Saving failed"
+msgstr "Speichern fehlgeschlagen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1537
+msgid "Saving produced some warnings"
+msgstr "Speichern führte zu einigen Warnungen"
+
+#: windows-pdf-editor/config.py:344
+msgid "Saving/exporting to single file"
+msgstr "Speichern/exportieren als einzelne Datei"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1580
+msgid "Saving…"
+msgstr "Speichern…"
+
+#: windows-pdf-editor/pageutils.py:349
+msgid "Scale"
+msgstr "Skalieren"
+
+#: windows-pdf-editor/pageutils.py:350
+msgid "Scale & Add margins"
+msgstr "Skalieren & Ränder hinzufügen"
+
+#: windows-pdf-editor/pageutils.py:122
+msgid "Scale factor"
+msgstr "Vergrößerung"
+
+#: windows-pdf-editor/exporter.py:516
+msgid "Scale mode:"
+msgstr "Skalierung:"
+
+#: data/menu.ui:234 data/menu.ui:424
+msgid "Select _All"
+msgstr "_Alles auswählen"
+
+#: data/menu.ui:249 data/menu.ui:439
+msgid "Select _Even Pages"
+msgstr "_Gerade Seiten auswählen"
+
+#: data/menu.ui:244 data/menu.ui:434
+msgid "Select _Odd Pages"
+msgstr "_Ungerade Seiten auswählen"
+
+#: data/menu.ui:269 data/menu.ui:459
+msgid "Select _Range"
+msgstr "_Bereich auswählen"
+
+#: windows-pdf-editor/pageutils.py:1131
+msgid "Select range of pages: "
+msgstr "Seiten auswählen: "
+
+#: windows-pdf-editor/windows-pdf-editor.py:3235
+msgid "Selected pages: "
+msgstr "Ausgewählte Seiten: "
+
+#: windows-pdf-editor/pageutils.py:699
+msgid "Show values"
+msgstr "Werte anzeigen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3198
+msgid "Software versions:"
+msgstr "Softwareversionen:"
+
+#: windows-pdf-editor/splitter.py:26
+msgid "Split Pages"
+msgstr "Seiten teilen"
+
+#: windows-pdf-editor/metadata.py:44
+msgid "Subject"
+msgstr "Thema"
+
+#: windows-pdf-editor/windows-pdf-editor.py:733
+msgid "Supported image files"
+msgstr "Unterstützte Bilddateien"
+
+#: windows-pdf-editor/config.py:376 windows-pdf-editor/config.py:385
+msgid "System setting"
+msgstr "Systemeinstellung"
+
+#: windows-pdf-editor/core.py:464
+#, python-brace-format
+msgid ""
+"The document “{}” is locked and requires a password before it can be opened."
+msgstr ""
+"Das Dokument »{}« ist gesperrt und ein Passwort wird benötigt, um es zu "
+"öffnen."
+
+#: windows-pdf-editor/windows-pdf-editor.py:2095
+msgid "The page has several images. Use \"Explode into Images\" first.\""
+msgstr ""
+"Die Seite hat mehrere Bilder. Verwenden Sie zunächst »In Bilder aufteilen«."
+
+#: windows-pdf-editor/windows-pdf-editor.py:584
+msgid "The page selection is not contiguous. Cannot unimpose."
+msgstr "Seitenauswahl ist nicht fortlaufend. Kann nicht aufgeteilt werden."
+
+#: windows-pdf-editor/core.py:463
+msgid "The password will be remembered until you close PDF Arranger."
+msgstr "Das Passwort wird gespeichert, bis PDF Arranger geschlossen wird."
+
+#: windows-pdf-editor/config.py:332
+msgid "Theme"
+msgstr "Erscheinungsbild"
+
+#: windows-pdf-editor/metadata.py:43
+msgid "Title"
+msgstr "Titel"
+
+#: windows-pdf-editor/pageutils.py:254
+msgid "Top"
+msgstr "Oben"
+
+#: windows-pdf-editor/pageutils.py:485
+msgid "Top to Bottom"
+msgstr "Oben nach unten"
+
+#: windows-pdf-editor/pageutils.py:1055
+msgid "Underlay"
+msgstr "Hintergrund"
+
+#: windows-pdf-editor/core.py:573 windows-pdf-editor/windows-pdf-editor.py:1803
+msgid "Unknown file format"
+msgstr "Unbekanntes Dateiformat"
+
+#: windows-pdf-editor/pageutils.py:1138
+msgid ""
+"Use a comma to separate page numbers, a dash to select a range of pages. \n"
+"e.g. : \"1,3,5-7,9\""
+msgstr ""
+"Benutzen Sie Kommas zum Aufzählen von Seitennummern und eine Bindestrich, um "
+"Nummernbereiche auszuwählen.\n"
+"z.B.: »1,3,5-7,9«"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3174
+msgid "User Manual"
+msgstr "Benutzerhandbuch"
+
+#: windows-pdf-editor/metadata.py:227
+msgid "Value"
+msgstr "Wert"
+
+#: windows-pdf-editor/pageutils.py:482
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: windows-pdf-editor/splitter.py:61
+msgid "Vertical Splits"
+msgstr "Senkrechte Teilungen"
+
+#: windows-pdf-editor/pageutils.py:554
+msgid "Vertical offset"
+msgstr "Vertikale Verschiebung"
+
+#: windows-pdf-editor/pageutils.py:139
+msgid "Width"
+msgstr "Breite"
+
+#: windows-pdf-editor/splitter.py:88
+msgid "Width in %"
+msgstr "Breite in %"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1237
+msgid "Your changes will be lost if you don’t save them."
+msgstr "Änderungen gehen verloren, wenn sie nicht gespeichert werden."
+
+#: data/windows-pdf-editor.ui:144
+msgid "Zoom In"
+msgstr "Vergrößern"
+
+#: data/windows-pdf-editor.ui:167
+msgid "Zoom Out"
+msgstr "Verkleinern"
+
+#: data/menu.ui:287
+msgid "Zoom _Fit"
+msgstr "Zoom _einpassen"
+
+#: data/menu.ui:279
+msgid "Zoom _In"
+msgstr "Ver_größern"
+
+#: data/menu.ui:283
+msgid "Zoom _Out"
+msgstr "Ver_kleinern"
+
+#: data/menu.ui:331
+msgid "_About"
+msgstr "Über _PDF Arranger"
+
+#: windows-pdf-editor/pageutils.py:1012
+msgid "_Apply"
+msgstr "An_wenden"
+
+#: data/menu.ui:218 data/menu.ui:514
+msgid "_Booklet"
+msgstr "Broschüre"
+
+#: windows-pdf-editor/config.py:318 windows-pdf-editor/metadata.py:216
+#: windows-pdf-editor/pageutils.py:327 windows-pdf-editor/windows-pdf-editor.py:1229
+#: windows-pdf-editor/windows-pdf-editor.py:1238 windows-pdf-editor/windows-pdf-editor.py:1360
+#: windows-pdf-editor/windows-pdf-editor.py:1427
+msgid "_Cancel"
+msgstr "_Abbrechen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1248 data/menu.ui:337
+msgid "_Close"
+msgstr "_Schließen"
+
+#: data/menu.ui:118 data/menu.ui:359
+msgid "_Copy"
+msgstr "_Kopieren"
+
+#: data/menu.ui:186 data/menu.ui:482
+msgid "_Crop Margins…"
+msgstr "Ränder _beschneiden …"
+
+#: data/menu.ui:110 data/menu.ui:351
+msgid "_Delete"
+msgstr "_Entfernen"
+
+#: data/menu.ui:239 data/menu.ui:429
+msgid "_Deselect All"
+msgstr "Auswahl au_fheben"
+
+#: data/menu.ui:107
+msgid "_Edit"
+msgstr "_Bearbeiten"
+
+#: data/menu.ui:157 data/menu.ui:403
+msgid "_Explode into Images"
+msgstr "In Bilder aufteilen"
+
+#: data/menu.ui:155 data/menu.ui:400
+msgid "_Extract"
+msgstr "_Extrahieren"
+
+#: data/menu.ui:297
+msgid "_Find"
+msgstr "_Suchen"
+
+#: data/menu.ui:300
+msgid "_Find…"
+msgstr "_Suchen…"
+
+#: data/menu.ui:220 data/menu.ui:516
+msgid "_Generate (imposition)"
+msgstr "_Erzeugen"
+
+#: data/menu.ui:190 data/menu.ui:486
+msgid "_Hide Margins…"
+msgstr "_Ränder verbergen …"
+
+#: data/menu.ui:30
+msgid "_Import"
+msgstr "_Importieren"
+
+#: data/menu.ui:264 data/menu.ui:454
+msgid "_Invert Selection"
+msgstr "Auswahl _umkehren"
+
+#: data/menu.ui:210 data/menu.ui:506
+msgid "_Merge Pages…"
+msgstr "Seiten _zusammenfügen …"
+
+#: data/menu.ui:36
+msgid "_New Window"
+msgstr "_Neues Fenster"
+
+#: windows-pdf-editor/config.py:319 windows-pdf-editor/metadata.py:217
+#: windows-pdf-editor/pageutils.py:328 windows-pdf-editor/windows-pdf-editor.py:3165
+msgid "_OK"
+msgstr "_Ok"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1426 data/menu.ui:24
+msgid "_Open"
+msgstr "_Öffnen"
+
+#: data/menu.ui:182 data/menu.ui:478
+msgid "_Page Size…"
+msgstr "_Seitengröße …"
+
+#: data/menu.ui:91
+msgid "_Print…"
+msgstr "_Drucken …"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1285 data/menu.ui:343
+msgid "_Quit"
+msgstr "Been_den"
+
+#: data/menu.ui:102
+msgid "_Redo"
+msgstr "_Wiederholen"
+
+#: windows-pdf-editor/pageutils.py:1012
+msgid "_Revert"
+msgstr "_Rückgängig machen"
+
+#: data/menu.ui:177 data/menu.ui:473
+msgid "_Rotate Right"
+msgstr "Nach _rechts drehen"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1238 windows-pdf-editor/windows-pdf-editor.py:1359
+#: data/menu.ui:42
+msgid "_Save"
+msgstr "_Speichern"
+
+#: data/menu.ui:231 data/menu.ui:421
+msgid "_Select"
+msgstr "Aus_wählen"
+
+#: data/menu.ui:224 data/menu.ui:520
+msgid "_Split (unimposition)"
+msgstr "_Aufteilen"
+
+#: data/menu.ui:206 data/menu.ui:502
+msgid "_Split Pages…"
+msgstr "_Seiten teilen…"
+
+#: data/menu.ui:98
+msgid "_Undo"
+msgstr "_Rückgängig"
+
+#: data/menu.ui:276
+msgid "_View"
+msgstr "_Ansicht"
+
+#: windows-pdf-editor/pageutils.py:143 windows-pdf-editor/pageutils.py:149
+#: windows-pdf-editor/pageutils.py:468 windows-pdf-editor/pageutils.py:518
+#: windows-pdf-editor/windows-pdf-editor.py:3240
+msgid "mm"
+msgstr "mm"
+
+#: windows-pdf-editor/core.py:730
+msgid "page"
+msgstr "Seite"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1071
+msgid "untitled"
+msgstr "unbenannt"

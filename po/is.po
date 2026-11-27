@@ -1,0 +1,913 @@
+# Icelandic translation of PDF Arranger
+# Copyright (C) 2021 PDF Arranger
+# This file is distributed under the same license as the windows-pdf-editor package.
+#
+# SPDX-FileCopyrightText: 2021, 2022, 2023, 2025 Sveinn í Felli <sv1@fellsnet.is>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-13 13:50+0100\n"
+"PO-Revision-Date: 2025-09-28 16:51+0000\n"
+"Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
+"Language-Team: Icelandic\n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 23.08.5\n"
+
+#: windows-pdf-editor/splitter.py:87
+msgid "#Col"
+msgstr "#Dál"
+
+#: windows-pdf-editor/splitter.py:87
+msgid "#Row"
+msgstr "#Röð"
+
+#: windows-pdf-editor/pageutils.py:127 windows-pdf-editor/pageutils.py:549
+#: windows-pdf-editor/pageutils.py:551
+msgid "%"
+msgstr "%"
+
+#: windows-pdf-editor/pageutils.py:275
+#, python-format
+msgid "% of height"
+msgstr "% af hæð"
+
+#: windows-pdf-editor/pageutils.py:275
+#, python-format
+msgid "% of width"
+msgstr "% af breidd"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3064
+#, python-format
+msgid "%s is a tool for rearranging and modifying PDF files."
+msgstr "%s er verkfæri til að endurraða og breyta PDF-skrám."
+
+#: windows-pdf-editor/config.py:255
+msgid "(Libhandy missing)"
+msgstr "(Libhandy vantar)"
+
+#: windows-pdf-editor/config.py:247
+msgid "(Requires restart)"
+msgstr "(krefst endurræsingar)"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1353
+#, python-format
+msgid "A file named \"%s\" already exists. Do you want to replace it?"
+msgstr "Það er þegar til skrá sem heitir \"%s\". Viltu skipta henni út?"
+
+#: data/menu.ui:234 data/menu.ui:403
+msgid "All From _Same File"
+msgstr "Allt úr _sömu skrá"
+
+#: windows-pdf-editor/windows-pdf-editor.py:699
+msgid "All files"
+msgstr "Allar skrár"
+
+#: windows-pdf-editor/windows-pdf-editor.py:500 windows-pdf-editor/windows-pdf-editor.py:571
+msgid "All pages must have the same size."
+msgstr "Allar síður verða að hafa sömu stærð."
+
+#: windows-pdf-editor/windows-pdf-editor.py:687
+msgid "All supported files"
+msgstr "Allar studdar skrár"
+
+#: windows-pdf-editor/exporter.py:578
+msgid "Auto Rotate"
+msgstr "Sjálfvirkur snúningur"
+
+#: windows-pdf-editor/pageutils.py:253
+msgid "Bottom"
+msgstr "Neðst"
+
+#: windows-pdf-editor/pageutils.py:482
+msgid "Bottom to Top"
+msgstr "Neðan og upp"
+
+#: windows-pdf-editor/core.py:568
+msgid "Clipboard image"
+msgstr "Mynd á klippispjaldi"
+
+#: windows-pdf-editor/pageutils.py:465 windows-pdf-editor/splitter.py:60
+msgid "Columns"
+msgstr "Dálkar"
+
+#: data/menu.ui:141 data/menu.ui:366
+msgid "Copy _Image"
+msgstr "Afrita _mynd"
+
+#: data/menu.ui:146 data/menu.ui:371
+msgid "Copy _Text"
+msgstr "Afrita _texta"
+
+#: windows-pdf-editor/metadata.py:49
+msgid "Created"
+msgstr "Búið til"
+
+#: windows-pdf-editor/metadata.py:47
+msgid "Creator"
+msgstr "Höfundur"
+
+#: windows-pdf-editor/metadata.py:48
+msgid "Creator tool"
+msgstr "Verkfæri fyrir hönnuði"
+
+#: windows-pdf-editor/pageutils.py:350
+msgid "Crop & Add margins"
+msgstr "Utansníða og bæta við spássíum"
+
+#: windows-pdf-editor/pageutils.py:942
+msgid "Crop Margins"
+msgstr "Skera utan af spássíum"
+
+#: data/menu.ui:174 data/menu.ui:449
+msgid "Crop White Borders"
+msgstr "Skera af hvíta jaðra"
+
+#: windows-pdf-editor/pageutils.py:265 windows-pdf-editor/windows-pdf-editor.py:3030
+msgid ""
+"Cropping/hiding does not remove any content from the PDF file, it only hides "
+"it."
+msgstr ""
+"Utanskurður eða felun fjarlægir ekki neitt efni úr PDF-skránni, það er"
+" einungis falið."
+
+#: data/menu.ui:94 data/menu.ui:314
+msgid "Cu_t"
+msgstr "_Klippa"
+
+#: windows-pdf-editor/pageutils.py:153
+msgid "Custom"
+msgstr "Sérsniðið"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1467
+msgid "Despite the warnings the document(s) should have no visible issues."
+msgstr ""
+"Þrátt fyrir aðvaranirnar er skjalið/skölin ekki með nein sýnileg vandamál."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1203
+msgid "Discard changes and close?"
+msgstr "Henda breytingum og loka?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1240
+msgid "Discard changes and quit?"
+msgstr "Henda breytingum og hætta?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3037
+msgid "Do not show this dialog again."
+msgstr "Ekki sýna þennan glugga aftur."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1194
+msgid "Do_n’t Save"
+msgstr "E_kki vista"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1474
+msgid "Don't show warnings when saving again."
+msgstr "Ekki birta neinar aðvaranir aftur við vistun."
+
+#: data/menu.ui:178 data/menu.ui:453
+msgid "Dupl_icate"
+msgstr "Tvíta_ka"
+
+#: data/menu.ui:52 data/menu.ui:486
+msgid "E_xport"
+msgstr "Fl_ytja út"
+
+#: data/menu.ui:55 data/menu.ui:489
+msgid "E_xport Selection to a Single File…"
+msgstr "Fl_ytja út valið í eina skrá…"
+
+#: data/menu.ui:278
+msgid "Edit _Properties"
+msgstr "_Breyta eiginleikum"
+
+#: windows-pdf-editor/metadata.py:202
+msgid "Edit properties"
+msgstr "Breyta eiginleikum"
+
+#: windows-pdf-editor/splitter.py:62
+msgid "Equal column width"
+msgstr "Jöfn breidd dálka"
+
+#: windows-pdf-editor/splitter.py:62
+msgid "Equal row height"
+msgstr "Jöfn hæð raða"
+
+#: windows-pdf-editor/windows-pdf-editor.py:2003
+msgid "Exploding into images…"
+msgstr "Sprengi í myndir…"
+
+#: data/menu.ui:60 data/menu.ui:494
+msgid "Export Selection to _Individual Files…"
+msgstr "Flyt_ja út valið í stakar skrár…"
+
+#: data/menu.ui:65 data/menu.ui:499
+msgid "Export _All Pages to Individual Files…"
+msgstr "Flytja út _allar síður í stakar skrár…"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1311
+msgid "Export…"
+msgstr "Flytja út…"
+
+#: windows-pdf-editor/core.py:570 windows-pdf-editor/windows-pdf-editor.py:1721
+msgid "File is neither pdf nor image"
+msgstr "Skráin er hvorki PDF-skrá né mynd"
+
+#: windows-pdf-editor/windows-pdf-editor.py:329
+msgid "File(s) to open"
+msgstr "Skrá(r) til að opna"
+
+#: windows-pdf-editor/pageutils.py:346
+msgid "Fit mode"
+msgstr "Aðlögun"
+
+#: windows-pdf-editor/exporter.py:576
+msgid "Fit to Full Page"
+msgstr "Aðlaga að allri síðunni"
+
+#: windows-pdf-editor/exporter.py:575
+msgid "Fit to Printable Area"
+msgstr "Aðlaga að prentanlegu svæði"
+
+#: windows-pdf-editor/pageutils.py:355
+msgid "Fit to paper"
+msgstr "Aðlaga að pappír"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3034
+msgid "For more info see"
+msgstr "Til að fá nánari upplýsingar geturðu skoðað"
+
+#: windows-pdf-editor/config.py:264
+msgid "For more options see:"
+msgstr "Fyrir fleiri valkosti skaltu skoða:"
+
+#: data/menu.ui:271
+msgid "Full_screen"
+msgstr "_Skjáfylli"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3080
+msgid "GNU General Public License (GPL) Version 3."
+msgstr "GNU General Public notkunarleyfið útgáfa 3."
+
+#: data/menu.ui:200 data/menu.ui:475
+msgid "Generate (imposition)"
+msgstr "Framkalla (uppsetning)"
+
+#: windows-pdf-editor/pageutils.py:144
+msgid "Height"
+msgstr "Hæð"
+
+#: windows-pdf-editor/splitter.py:88
+msgid "Height in %"
+msgstr "Hæð í %"
+
+#: windows-pdf-editor/pageutils.py:942
+msgid "Hide Margins"
+msgstr "Fela spássíur"
+
+#: windows-pdf-editor/pageutils.py:477
+msgid "Horizontal"
+msgstr "Lárétt"
+
+#: windows-pdf-editor/splitter.py:61
+msgid "Horizontal Splits"
+msgstr "Klofið lárétt"
+
+#: windows-pdf-editor/pageutils.py:548
+msgid "Horizontal offset"
+msgstr "Lárétt hliðrun"
+
+#: windows-pdf-editor/core.py:559
+msgid "Image files are only supported with img2pdf"
+msgstr "Myndskrár eru einungis studdar í gegnum img2pdf"
+
+#: windows-pdf-editor/core.py:565
+msgid "Image format is not supported by img2pdf"
+msgstr "Myndskrársnið er ekki stutt af img2pdf"
+
+#: windows-pdf-editor/windows-pdf-editor.py:2000
+msgid "Img2pdf missing."
+msgstr "Img2pdf vantar."
+
+#: data/windows-pdf-editor.ui:58
+msgid "Import"
+msgstr "Flytja inn"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1544
+msgid "Import…"
+msgstr "Flytja inn…"
+
+#: data/menu.ui:194 data/menu.ui:469
+msgid "Insert Blan_k Page…"
+msgstr "Set_ja inn auða síðu…"
+
+#: windows-pdf-editor/pageutils.py:431
+msgid "Insert Blank Page"
+msgstr "Setja inn auða síðu"
+
+#: windows-pdf-editor/metadata.py:173
+msgid "Invalid date format. Input discarded."
+msgstr "Ógilt dagsetningasnið. Inntaki hent."
+
+#: windows-pdf-editor/windows-pdf-editor.py:3067
+#, python-format
+msgid "It uses libqpdf %s, pikepdf %s, GTK %s and Python %s."
+msgstr "Notar libqpdf %s, pikepdf %s, GTK %s og Python %s."
+
+#: windows-pdf-editor/metadata.py:45
+msgid "Keywords"
+msgstr "Stikkorð"
+
+#: windows-pdf-editor/pageutils.py:163
+msgid "Landscape"
+msgstr "Langsnið"
+
+#: windows-pdf-editor/config.py:245
+msgid "Language"
+msgstr "Tungumál"
+
+#: windows-pdf-editor/pageutils.py:253
+msgid "Left"
+msgstr "Vinstri"
+
+#: windows-pdf-editor/pageutils.py:479
+msgid "Left to Right"
+msgstr "Vinstri til hægri"
+
+#: data/windows-pdf-editor.ui:122
+msgid "Main Menu"
+msgstr "Aðalvalmynd"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3075
+msgid "Maintainers and contributors"
+msgstr "Höfundar og önnur framlög"
+
+#: windows-pdf-editor/pageutils.py:463
+msgid "Margin"
+msgstr "Spássía"
+
+#: windows-pdf-editor/pageutils.py:449
+msgid "Merge Pages"
+msgstr "Sameina síður"
+
+#: windows-pdf-editor/pageutils.py:514
+msgid "Merged page size:"
+msgstr "Stærð á sameinaðri síðu:"
+
+#: windows-pdf-editor/metadata.py:50
+msgid "Modified"
+msgstr "Breytt"
+
+#: windows-pdf-editor/pageutils.py:494
+msgid "Non-uniform page size - using max size"
+msgstr "Ekki-einsleit blaðastærð - nota hámarksstærð"
+
+#: windows-pdf-editor/exporter.py:574
+msgid "None"
+msgstr "Ekkert"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3023
+msgid "Note"
+msgstr "Minnispunktur"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3029
+msgid "Note the limitations:"
+msgstr "Athugaðu takmarkanirnar:"
+
+#: data/windows-pdf-editor.ui:37
+msgid "Open"
+msgstr "Opna"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1409
+msgid "Open…"
+msgstr "Opna..."
+
+#: windows-pdf-editor/pageutils.py:161
+msgid "Orientation"
+msgstr "Stefna"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3031
+msgid "Outlines and links can be preserved only in certain cases."
+msgstr "Aðeins er hægt að varðveita stigskipan og tengla í ákveðnum tilfellum."
+
+#: windows-pdf-editor/pageutils.py:995
+msgid "Overlay"
+msgstr "Yfirlag"
+
+#: windows-pdf-editor/windows-pdf-editor.py:310
+msgid ""
+"PDF Arranger is a small python-gtk application, which helps the user to "
+"merge or split pdf documents and rotate, crop and rearrange their pages "
+"using an interactive and intuitive graphical interface. It is a frontend for "
+"pikepdf."
+msgstr ""
+"PDF Arranger er lítið python-gtk forrit, sem hjálpar notandanum að sameina "
+"eða skipta upp PDF-skjölum, snúa síðum eða skera utan af þeim, allt í "
+"gagnvirku og auðveldu myndrænu viðmóti. Það er í grunninn aðgangsviðmót "
+"fyrir pikepdf."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1715
+msgid "PDF document is damaged"
+msgstr "PDF-skjal er skemmt"
+
+#: windows-pdf-editor/windows-pdf-editor.py:691
+msgid "PDF files"
+msgstr "PDF-skrár"
+
+#: windows-pdf-editor/exporter.py:614
+msgid "Page Handling"
+msgstr "Meðhöndlun síðna"
+
+#: windows-pdf-editor/pageutils.py:490
+msgid "Page Order"
+msgstr "Síðuröð"
+
+#: windows-pdf-editor/pageutils.py:342
+msgid "Page size"
+msgstr "Blaðsíðustærð"
+
+#: windows-pdf-editor/pageutils.py:150
+msgid "Paper size"
+msgstr "Pappírsstærð"
+
+#: windows-pdf-editor/core.py:456
+msgid "Password"
+msgstr "Lykilorð"
+
+#: windows-pdf-editor/core.py:434
+msgid "Password required"
+msgstr "Lykilorð nauðsynlegt"
+
+#: data/menu.ui:107 data/menu.ui:327
+msgid "Past_e Special"
+msgstr "Sérstök _líming"
+
+#: data/menu.ui:124 data/menu.ui:345
+msgid "Paste As O_verlay…"
+msgstr "Líma sem _yfirlag…"
+
+#: data/menu.ui:119 data/menu.ui:340
+msgid "Paste As _Even Pages"
+msgstr "Líma s_em jafntölusíður"
+
+#: data/menu.ui:114 data/menu.ui:335
+msgid "Paste As _Odd Pages"
+msgstr "Líma sem _oddatölusíður"
+
+#: data/menu.ui:129 data/menu.ui:350
+msgid "Paste As _Underlay…"
+msgstr "Líma sem _undirlag…"
+
+#: data/menu.ui:102 data/menu.ui:322
+msgid "Paste _After"
+msgstr "Lím_a á eftir"
+
+#: data/menu.ui:109 data/menu.ui:330
+msgid "Paste _Before"
+msgstr "Lí_ma á undan"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1847
+msgid "Pasted data not valid. Aborting paste."
+msgstr "Límd gögn ekki gild. Hætti við límingu."
+
+#: windows-pdf-editor/pageutils.py:162
+msgid "Portrait"
+msgstr "Skammsnið"
+
+#: data/menu.ui:284
+msgid "Pre_ferences"
+msgstr "K_jörstillingar"
+
+#: windows-pdf-editor/config.py:235
+msgid "Preferences"
+msgstr "Kjörstillingar"
+
+#: windows-pdf-editor/windows-pdf-editor.py:321
+msgid "Print the version of PDF Arranger and exit"
+msgstr "Birta upplýsingar um PDF Arranger og hætta"
+
+#: windows-pdf-editor/config.py:260
+msgid "Printing"
+msgstr "Prentun"
+
+#: windows-pdf-editor/exporter.py:594
+msgid "Printing…"
+msgstr "Prenta..."
+
+#: windows-pdf-editor/metadata.py:46
+msgid "Producer"
+msgstr "Framleiðandi"
+
+#: windows-pdf-editor/metadata.py:216
+msgid "Property"
+msgstr "Eiginleiki"
+
+#: windows-pdf-editor/pageutils.py:1060
+msgid "Range Select"
+msgstr "Velja umfang"
+
+#: data/menu.ui:182 data/menu.ui:457
+msgid "Re_verse Order"
+msgstr "Öfu_g röð"
+
+#: windows-pdf-editor/pageutils.py:356
+msgid "Relative"
+msgstr "Hlutfallslegt"
+
+#: windows-pdf-editor/exporter.py:632
+msgid "Rendering Preview…"
+msgstr "Myndgeri forskoðun…"
+
+#: windows-pdf-editor/windows-pdf-editor.py:955
+msgid "Rendering…"
+msgstr "Myndgeri…"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1355
+msgid "Replace"
+msgstr "Skipta út"
+
+#: windows-pdf-editor/pageutils.py:253
+msgid "Right"
+msgstr "Hægri"
+
+#: windows-pdf-editor/pageutils.py:480
+msgid "Right to Left"
+msgstr "Hægri til vinstri"
+
+#: data/windows-pdf-editor.ui:203
+msgid "Rotate Left"
+msgstr "Snúa til vinstri"
+
+#: data/windows-pdf-editor.ui:227
+msgid "Rotate Right"
+msgstr "Snúa til hægri"
+
+#: data/menu.ui:152 data/menu.ui:427
+msgid "Rotate _Left"
+msgstr "Snúa til _vinstri"
+
+#: windows-pdf-editor/pageutils.py:466 windows-pdf-editor/splitter.py:60
+msgid "Rows"
+msgstr "Raðir"
+
+#: windows-pdf-editor/windows-pdf-editor.py:3070
+#, python-format
+msgid "Running on %s"
+msgstr "Keyrir á %s"
+
+#: data/menu.ui:239 data/menu.ui:408
+msgid "Same Page _Format"
+msgstr "Sama _blaðsíðusnið"
+
+#: data/windows-pdf-editor.ui:78
+msgid "Save"
+msgstr "Vista"
+
+#: data/windows-pdf-editor.ui:97
+msgid "Save As"
+msgstr "Vista sem"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1311
+msgid "Save As…"
+msgstr "Vista sem…"
+
+#: data/menu.ui:47
+msgid "Save _As…"
+msgstr "Vist_a sem..."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1212
+msgid "Save changes before closing?"
+msgstr "Vista breytingar áður en lokað er?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1249
+msgid "Save changes before quitting?"
+msgstr "Vista breytingar áður en þú hættir?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1209
+msgid "Save changes to “{}” before closing?"
+msgstr "Vista breytingar á '{}' áður en lokað er?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1246
+msgid "Save changes to “{}” before quitting?"
+msgstr "Vista breytingar á '{}' áður en þú hættir?"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1466
+msgid "Saving produced some warnings"
+msgstr "Vistun gaf einhverjar aðvaranir"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1505
+msgid "Saving…"
+msgstr "Vista…"
+
+#: windows-pdf-editor/pageutils.py:348
+msgid "Scale"
+msgstr "Kvörðun"
+
+#: windows-pdf-editor/pageutils.py:349
+msgid "Scale & Add margins"
+msgstr "Kvarða og bæta við spássíum"
+
+#: windows-pdf-editor/pageutils.py:121
+msgid "Scale factor"
+msgstr "Kvörðunargildi"
+
+#: windows-pdf-editor/exporter.py:572
+msgid "Scale mode:"
+msgstr "Kvörðunarhamur:"
+
+#: data/menu.ui:214 data/menu.ui:383
+msgid "Select _All"
+msgstr "Velja _allt"
+
+#: data/menu.ui:229 data/menu.ui:398
+msgid "Select _Even Pages"
+msgstr "V_elja jafntölusíður"
+
+#: data/menu.ui:224 data/menu.ui:393
+msgid "Select _Odd Pages"
+msgstr "Velja _oddatölusíður"
+
+#: data/menu.ui:249 data/menu.ui:418
+msgid "Select _Range"
+msgstr "Velja _umfang"
+
+#: windows-pdf-editor/pageutils.py:1069
+msgid "Select range of pages: "
+msgstr "Veldu röð af síðum: "
+
+#: windows-pdf-editor/windows-pdf-editor.py:3098
+msgid "Selected pages: "
+msgstr "Valdar síður:"
+
+#: windows-pdf-editor/pageutils.py:644
+msgid "Show values"
+msgstr "Sýna gildi"
+
+#: data/menu.ui:204 data/menu.ui:479
+msgid "Split (unimposition)"
+msgstr "Skipta upp (fjarlægja uppsetningu)"
+
+#: windows-pdf-editor/splitter.py:26
+msgid "Split Pages"
+msgstr "Kljúfa síður"
+
+#: windows-pdf-editor/metadata.py:44
+msgid "Subject"
+msgstr "Viðfangsefni"
+
+#: windows-pdf-editor/windows-pdf-editor.py:704
+msgid "Supported image files"
+msgstr "Studdar myndskrár"
+
+#: windows-pdf-editor/config.py:275 windows-pdf-editor/config.py:283
+msgid "System setting"
+msgstr "Kerfisstilling"
+
+#: windows-pdf-editor/core.py:446
+msgid ""
+"The document “{}” is locked and requires a password before it can be opened."
+msgstr "Skjalið “{}” er læst, til að opna það þarf lykilorð."
+
+#: windows-pdf-editor/windows-pdf-editor.py:1976
+msgid "The page has several images. Use \"Explode into Images\" first.\""
+msgstr "Síðan er með nokkrar myndir. Notaðu fyrst \"Sprengja í stakar myndir\""
+
+#: windows-pdf-editor/windows-pdf-editor.py:558
+msgid "The page selection is not contiguous. Cannot unimpose."
+msgstr "Valdar síður eru ekki samfelldar. Get ekki fjarlægt uppsetningu."
+
+#: windows-pdf-editor/core.py:445
+msgid "The password will be remembered until you close PDF Arranger."
+msgstr "Lykilorðið er geymt þar til þú lokar PDF Arranger."
+
+#: windows-pdf-editor/config.py:253
+msgid "Theme"
+msgstr "Þema"
+
+#: windows-pdf-editor/metadata.py:43
+msgid "Title"
+msgstr "Titill"
+
+#: windows-pdf-editor/pageutils.py:253
+msgid "Top"
+msgstr "Efst"
+
+#: windows-pdf-editor/pageutils.py:481
+msgid "Top to Bottom"
+msgstr "Ofan og niður"
+
+#: windows-pdf-editor/pageutils.py:995
+msgid "Underlay"
+msgstr "Undirlag"
+
+#: windows-pdf-editor/core.py:543 windows-pdf-editor/windows-pdf-editor.py:1711
+msgid "Unknown file format"
+msgstr "Óþekkt skráarsnið"
+
+#: windows-pdf-editor/pageutils.py:1076
+msgid ""
+"Use a comma to separate page numbers, a dash to select a range of pages. \n"
+"e.g. : \"1,3,5-7,9\""
+msgstr ""
+"Notaðu kommu til að aðgreina blaðsíðunúmer, en bandstrik til að velja röð af"
+" síðum.\n"
+"Dæmi: \"1,3,5-7,9\""
+
+#: windows-pdf-editor/windows-pdf-editor.py:3035
+msgid "User Manual"
+msgstr "Notendahandbók"
+
+#: windows-pdf-editor/metadata.py:216
+msgid "Value"
+msgstr "Gildi"
+
+#: windows-pdf-editor/pageutils.py:478
+msgid "Vertical"
+msgstr "Lóðrétt"
+
+#: windows-pdf-editor/splitter.py:61
+msgid "Vertical Splits"
+msgstr "Klofið lóðrétt"
+
+#: windows-pdf-editor/pageutils.py:550
+msgid "Vertical offset"
+msgstr "Lóðrétt hliðrun"
+
+#: windows-pdf-editor/pageutils.py:138
+msgid "Width"
+msgstr "Breidd"
+
+#: windows-pdf-editor/splitter.py:88
+msgid "Width in %"
+msgstr "Breidd í %"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1193
+msgid "Your changes will be lost if you don’t save them."
+msgstr "Breytingarnar þínar tapast ef þú vistar þær ekki."
+
+#: data/windows-pdf-editor.ui:144
+msgid "Zoom In"
+msgstr "Renna að"
+
+#: data/windows-pdf-editor.ui:167
+msgid "Zoom Out"
+msgstr "Renna frá"
+
+#: data/menu.ui:267
+msgid "Zoom _Fit"
+msgstr "Aðdráttur svo _passi"
+
+#: data/menu.ui:259
+msgid "Zoom _In"
+msgstr "Renna _að"
+
+#: data/menu.ui:263
+msgid "Zoom _Out"
+msgstr "Renna _frá"
+
+#: data/menu.ui:290
+msgid "_About"
+msgstr "_Um hugbúnaðinn"
+
+#: windows-pdf-editor/pageutils.py:952
+msgid "_Apply"
+msgstr "Virkj_a"
+
+#: data/menu.ui:198 data/menu.ui:473
+msgid "_Booklet"
+msgstr "_Bæklingur"
+
+#: windows-pdf-editor/config.py:239 windows-pdf-editor/metadata.py:205
+#: windows-pdf-editor/pageutils.py:326 windows-pdf-editor/windows-pdf-editor.py:1185
+#: windows-pdf-editor/windows-pdf-editor.py:1194 windows-pdf-editor/windows-pdf-editor.py:1317
+#: windows-pdf-editor/windows-pdf-editor.py:1367
+msgid "_Cancel"
+msgstr "_Hætta við"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1204 data/menu.ui:296
+msgid "_Close"
+msgstr "_Loka"
+
+#: data/menu.ui:98 data/menu.ui:318
+msgid "_Copy"
+msgstr "A_frita"
+
+#: data/menu.ui:166 data/menu.ui:441
+msgid "_Crop Margins…"
+msgstr "_Utansníða spássíur"
+
+#: data/menu.ui:90 data/menu.ui:310
+msgid "_Delete"
+msgstr "_Eyða"
+
+#: data/menu.ui:219 data/menu.ui:388
+msgid "_Deselect All"
+msgstr "A_fvelja allt"
+
+#: data/menu.ui:87
+msgid "_Edit"
+msgstr "Br_eyta"
+
+#: data/menu.ui:137 data/menu.ui:362
+msgid "_Explode into Images"
+msgstr "Spr_engja í stakar myndir"
+
+#: data/menu.ui:135 data/menu.ui:359
+msgid "_Extract"
+msgstr "Sæ_kja"
+
+#: data/menu.ui:170 data/menu.ui:445
+msgid "_Hide Margins…"
+msgstr "_Fela spássíur…"
+
+#: data/menu.ui:30
+msgid "_Import"
+msgstr "Flytja _inn"
+
+#: data/menu.ui:244 data/menu.ui:413
+msgid "_Invert Selection"
+msgstr "Snúa vali v_ið"
+
+#: data/menu.ui:190 data/menu.ui:465
+msgid "_Merge Pages…"
+msgstr "Sa_meina síður…"
+
+#: data/menu.ui:36
+msgid "_New Window"
+msgstr "_Nýr gluggi"
+
+#: windows-pdf-editor/config.py:240 windows-pdf-editor/metadata.py:206
+#: windows-pdf-editor/pageutils.py:327 windows-pdf-editor/windows-pdf-editor.py:3026
+msgid "_OK"
+msgstr "Í _lagi"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1366 data/menu.ui:24
+msgid "_Open"
+msgstr "_Opna"
+
+#: data/menu.ui:162 data/menu.ui:437
+msgid "_Page Size…"
+msgstr "_Blaðsíðustærð…"
+
+#: data/menu.ui:71
+msgid "_Print…"
+msgstr "_Prenta…"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1241 data/menu.ui:302
+msgid "_Quit"
+msgstr "_Hætta"
+
+#: data/menu.ui:82
+msgid "_Redo"
+msgstr "Endu_rtaka"
+
+#: windows-pdf-editor/pageutils.py:952
+msgid "_Revert"
+msgstr "Ta_ka til baka"
+
+#: data/menu.ui:157 data/menu.ui:432
+msgid "_Rotate Right"
+msgstr "Snúa til _hægri"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1194 windows-pdf-editor/windows-pdf-editor.py:1316
+#: data/menu.ui:42
+msgid "_Save"
+msgstr "Vi_sta"
+
+#: data/menu.ui:211 data/menu.ui:380
+msgid "_Select"
+msgstr "_Velja"
+
+#: data/menu.ui:186 data/menu.ui:461
+msgid "_Split Pages…"
+msgstr "_Kljúfa síður…"
+
+#: data/menu.ui:78
+msgid "_Undo"
+msgstr "Aft_urkalla"
+
+#: data/menu.ui:256
+msgid "_View"
+msgstr "S_koða"
+
+#: windows-pdf-editor/pageutils.py:142 windows-pdf-editor/pageutils.py:148
+#: windows-pdf-editor/pageutils.py:464 windows-pdf-editor/pageutils.py:514
+msgid "mm"
+msgstr "mm"
+
+#: windows-pdf-editor/core.py:695
+msgid "page"
+msgstr "síða"
+
+#: windows-pdf-editor/windows-pdf-editor.py:1035
+msgid "untitled"
+msgstr "ónefnt"
+
+#~ msgid "Generate Booklet"
+#~ msgstr "Útbúa bækling"
+
+#~ msgid "Page Size:"
+#~ msgstr "Blaðsíðustærð:"

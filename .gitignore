@@ -1,0 +1,5 @@
+__pycache__
+venv/
+tests/exporter/out.pdf
+build/
+windows-pdf-editor.egg-info/

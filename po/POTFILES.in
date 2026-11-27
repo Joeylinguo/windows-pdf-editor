@@ -1,0 +1,5 @@
+windows-pdf-editor/windows-pdf-editor.py
+windows-pdf-editor/metadata.py
+windows-pdf-editor/pageutils.py
+data/windows-pdf-editor.ui
+data/menu.ui
